@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>WebTable Pro</title>
+    <link rel="stylesheet" href="popup.css">
+  </head>
+  <body>
+    <main class="popup-shell">
+      <header class="app-header">
+        <div>
+          <h1>WebTable Pro</h1>
+          <p>网页表格转换器</p>
+        </div>
+        <button id="refreshButton" class="icon-button" type="button" title="重新检测当前页面表格" aria-label="重新检测">
+          <span aria-hidden="true">&#8635;</span>
+        </button>
+      </header>
+
+      <section class="settings-panel" aria-label="导出配置">
+        <label>
+          <span>SQL 表名</span>
+          <input id="sqlTableName" name="sqlTableName" type="text" value="table_name" spellcheck="false">
+        </label>
+        <label>
+          <span>类名</span>
+          <input id="className" name="className" type="text" value="WebTableEntity" spellcheck="false">
+        </label>
+      </section>
+
+      <p id="statusMessage" class="status-message" role="status" aria-live="polite"></p>
+      <section id="tableList" class="table-list" aria-label="检测到的表格"></section>
+    </main>
+    <script src="popup.js"></script>
+  </body>
+</html>
